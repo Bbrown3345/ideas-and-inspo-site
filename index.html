@@ -2,37 +2,36 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Our Wedding Idea Binder</title>
+<title>Wedding Ideas and Inspo Links</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap');
 
 :root{
-  --ink:#F2ECDD;
-  --ink-dim:#B9B3A6;
-  --paper:#1B1F2B;
-  --paper-raised:#232838;
-  --lead:#0E1119;
+  --ink:#2E3B26;
+  --ink-soft:#4E5947;
+  --ink-dim:#7C8574;
+  --paper:#F7F4EC;
+  --card:#FFFFFF;
+  --border:#E4E0D2;
+  --pill-bg:#E7ECDF;
 
-  --c-ceremony:#E3A857;
-  --c-dayof:#C1485B;
-  --c-photo:#3E7CB1;
-  --c-music:#8B5FBF;
-  --c-decor:#6E8F5C;
-  --c-cake:#D9739F;
-  --c-food:#4FA187;
-  --c-planning:#4E6E8E;
-  --c-theme:#5C4A8A;
-  --c-fun:#3E9C8F;
-  --c-post:#B5722F;
+  --c-ceremony:#C08A54;
+  --c-dayof:#45573A;
+  --c-photo:#6B8F82;
+  --c-music:#8C6D4F;
+  --c-decor:#7A9B76;
+  --c-cake:#B98B7A;
+  --c-food:#A68A3D;
+  --c-planning:#5C7A6B;
+  --c-theme:#556B5C;
+  --c-fun:#C9A227;
+  --c-post:#A9714F;
 }
 
 *{box-sizing:border-box;}
 html,body{margin:0;padding:0;}
 body{
-  background:
-    radial-gradient(ellipse at 20% -10%, rgba(139,95,191,0.10), transparent 55%),
-    radial-gradient(ellipse at 90% 10%, rgba(62,124,177,0.10), transparent 50%),
-    var(--paper);
+  background:var(--paper);
   color:var(--ink);
   font-family:'Inter',sans-serif;
   min-height:100vh;
@@ -42,7 +41,7 @@ body{
 header{
   padding:44px 24px 18px;
   text-align:center;
-  border-bottom:1px solid rgba(242,236,221,0.08);
+  border-bottom:1px solid var(--border);
 }
 .eyebrow{
   font-family:'Inter',sans-serif;
@@ -59,9 +58,10 @@ h1{
   font-size:clamp(30px,5vw,46px);
   margin:0 0 8px;
   letter-spacing:-0.01em;
+  color:var(--ink);
 }
 .sub{
-  color:var(--ink-dim);
+  color:var(--ink-soft);
   font-size:14.5px;
   max-width:520px;
   margin:0 auto;
@@ -76,8 +76,8 @@ h1{
 }
 .search-wrap input{
   width:100%;
-  background:var(--paper-raised);
-  border:1px solid rgba(242,236,221,0.14);
+  background:var(--card);
+  border:1px solid var(--border);
   color:var(--ink);
   font-family:'Inter',sans-serif;
   font-size:14.5px;
@@ -87,9 +87,9 @@ h1{
   transition:border-color .15s ease;
 }
 .search-wrap input::placeholder{color:var(--ink-dim);}
-.search-wrap input:focus{border-color:rgba(242,236,221,0.4);}
+.search-wrap input:focus{border-color:var(--c-decor);}
 
-/* stained-glass tab strip */
+/* tab strip */
 .tabs-outer{
   max-width:1080px;
   margin:30px auto 0;
@@ -98,45 +98,44 @@ h1{
 .tabs{
   display:flex;
   flex-wrap:wrap;
-  gap:2px;
-  background:var(--lead);
-  padding:3px;
-  border-radius:10px;
+  gap:7px;
 }
 .tab{
   --tc:var(--ink-dim);
   position:relative;
-  flex:1 1 auto;
-  min-width:96px;
-  text-align:center;
-  padding:11px 14px;
+  padding:9px 16px;
   font-size:12.5px;
   font-weight:600;
-  letter-spacing:.02em;
-  color:rgba(242,236,221,0.55);
-  background:linear-gradient(160deg, rgba(255,255,255,0.02), rgba(0,0,0,0.18));
-  border:none;
-  border-top:2px solid rgba(255,255,255,0.06);
+  letter-spacing:.01em;
+  color:var(--ink-soft);
+  background:var(--pill-bg);
+  border:1px solid var(--border);
+  border-radius:999px;
   cursor:pointer;
-  transition:all .18s ease;
+  transition:all .15s ease;
   font-family:'Inter',sans-serif;
+  display:flex;
+  align-items:center;
+  gap:7px;
 }
-.tab:first-child{border-radius:8px 0 0 6px;}
-.tab:last-child{border-radius:0 8px 6px 0;}
+.tab .dot{
+  width:7px;height:7px;
+  border-radius:50%;
+  background:var(--tc);
+  flex:none;
+}
 .tab .count{
-  display:block;
-  font-size:10px;
+  font-size:11px;
   font-weight:500;
-  opacity:.7;
-  margin-top:2px;
+  opacity:.65;
 }
-.tab:hover{background:linear-gradient(160deg, rgba(255,255,255,0.06), rgba(0,0,0,0.1));}
+.tab:hover{background:#DCE3D2;}
 .tab.active{
-  color:#1B1F2B;
-  background:linear-gradient(160deg, var(--tc), color-mix(in srgb, var(--tc) 70%, black));
-  border-top-color:color-mix(in srgb, var(--tc) 60%, white);
-  box-shadow:0 6px 14px -6px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.3);
+  color:#FFFDF8;
+  background:var(--tc);
+  border-color:var(--tc);
 }
+.tab.active .dot{background:#FFFDF8;}
 
 /* grid */
 .grid-wrap{max-width:1080px;margin:0 auto;padding:26px 16px 0;}
@@ -155,20 +154,19 @@ h1{
   display:flex;
   flex-direction:column;
   gap:10px;
-  background:var(--paper-raised);
-  border:1px solid rgba(242,236,221,0.08);
+  background:var(--card);
+  border:1px solid var(--border);
   border-left:3px solid var(--tc);
   border-radius:8px;
   padding:14px 15px;
   text-decoration:none;
   color:var(--ink);
-  transition:transform .12s ease, border-color .12s ease, background .12s ease;
+  transition:transform .12s ease, box-shadow .12s ease, border-color .12s ease;
 }
 .card:hover{
   transform:translateY(-2px);
-  background:#272C3D;
-  border-color:rgba(242,236,221,0.16);
-  border-left-color:var(--tc);
+  box-shadow:0 8px 18px -10px rgba(46,59,38,0.25);
+  border-color:var(--tc);
 }
 .card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;}
 .card-title{
@@ -176,6 +174,7 @@ h1{
   font-weight:600;
   font-size:16px;
   line-height:1.3;
+  color:var(--ink);
 }
 .badge{
   flex:none;
@@ -188,7 +187,7 @@ h1{
 }
 .badge.fb{background:#3b5998;}
 .badge.ig{background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af,#515bd4);}
-.badge.tt{background:#111;border:1px solid #444;}
+.badge.tt{background:#1f2420;}
 
 .card-foot{
   display:flex;
@@ -224,7 +223,6 @@ footer{
 }
 
 @media (max-width:560px){
-  .tab{min-width:74px;font-size:11px;padding:10px 8px;}
   header{padding:32px 18px 14px;}
 }
 </style>
@@ -233,7 +231,7 @@ footer{
 
 <header>
   <div class="eyebrow">A Year of Saved Links, Finally Sorted</div>
-  <h1>Our Wedding Idea Binder</h1>
+  <h1>Wedding Ideas and Inspo Links</h1>
   <p class="sub">Every tip, tutorial, and "we have to do this" moment we sent each other &mdash; out of the scroll and into one place.</p>
 </header>
 
@@ -347,7 +345,7 @@ function renderTabs(){
     const btn = document.createElement('button');
     btn.className = 'tab' + (activeCat===cat.key ? ' active' : '');
     if(cat.color) btn.style.setProperty('--tc', cat.color);
-    btn.innerHTML = cat.label + '<span class="count">'+n+'</span>';
+    btn.innerHTML = (cat.key==='all' ? '' : '<span class="dot"></span>') + cat.label + ' <span class="count">'+n+'</span>';
     btn.onclick = ()=>{ activeCat = cat.key; render(); };
     tabsEl.appendChild(btn);
   });
